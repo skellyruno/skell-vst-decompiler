@@ -502,6 +502,15 @@ jobs:
           cd benchmarks/vmr_corpus
           python -m unittest -v test_vmr_archive_audit.py test_vmr_scope_census.py test_family_audit
 
+      - name: Owner-export capture qualification and all-target measurement plan (owned fixtures)
+        run: |
+          cd benchmarks/observable_capture
+          OPENBLAS_NUM_THREADS=1 python -m unittest -v test_observable_audio test_capture_tools
+          python target_plan.py "../../reports/native_scoped/vmr_archive_verified_20261128.json" "../../reports/family_audit_summary.json" /tmp/skell_target_capture_plan.json
+          cmp /tmp/skell_target_capture_plan.json ../../reports/all_target_capture_plan.json
+          OPENBLAS_NUM_THREADS=1 python fixture_bench.py /tmp/skell_observable_fixture.json
+          python -c "import json; r=json.load(open('/tmp/skell_observable_fixture.json')); assert r['fixture_cohorts']==30 and r['capture_renders']==360 and len(r['rows'])==30; assert all(x['status']=='SCREENED_FIXTURE' for x in r['rows']); assert all(any(o['peak_above_resolution']) for x in r['rows'] for o in x['observations'])"
+
   windows-owned-vst3-host:
     runs-on: windows-latest
     timeout-minutes: 50
