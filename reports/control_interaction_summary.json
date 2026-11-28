@@ -1,0 +1,67 @@
+{
+  "scope": "independent built-in and original synthetic fixtures; no host latency verification or vendor capture",
+  "observations": 480,
+  "matrices": 60,
+  "families": {
+    "chorus": {
+      "screened": 6,
+      "interaction_detected": 6,
+      "max_peak": 0.21742114424705505,
+      "max_repeat_rms": 0.0
+    },
+    "clip": {
+      "screened": 6,
+      "interaction_detected": 6,
+      "max_peak": 0.5011872053146362,
+      "max_repeat_rms": 0.0
+    },
+    "color": {
+      "screened": 6,
+      "interaction_detected": 6,
+      "max_peak": 0.9206366539001465,
+      "max_repeat_rms": 0.0
+    },
+    "compressor": {
+      "screened": 6,
+      "interaction_detected": 6,
+      "max_peak": 0.21999989449977875,
+      "max_repeat_rms": 0.0
+    },
+    "delay": {
+      "screened": 6,
+      "interaction_detected": 6,
+      "max_peak": 0.3032865822315216,
+      "max_repeat_rms": 0.0
+    },
+    "eq": {
+      "screened": 6,
+      "interaction_detected": 6,
+      "max_peak": 0.43879467248916626,
+      "max_repeat_rms": 0.0
+    },
+    "pitch_plus_gain": {
+      "screened": 6,
+      "interaction_detected": 6,
+      "max_peak": 0.39642226696014404,
+      "max_repeat_rms": 0.0
+    },
+    "reverb": {
+      "screened": 6,
+      "interaction_detected": 6,
+      "max_peak": 0.5419791340827942,
+      "max_repeat_rms": 0.0
+    },
+    "sidechain_original": {
+      "screened": 6,
+      "interaction_detected": 6,
+      "max_peak": 0.22751856364831025,
+      "max_repeat_rms": 0.0
+    },
+    "stereo_original": {
+      "screened": 6,
+      "interaction_detected": 6,
+      "max_peak": 0.478870153427124,
+      "max_repeat_rms": 0.0
+    }
+  }
+}

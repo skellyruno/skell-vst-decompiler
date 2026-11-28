@@ -9,9 +9,9 @@ class StatefulStereoMod {
 public:
     struct Controls { double center=7.4, depth=3., rate=.91, spread=1.57, feedback=.35, cross=.5, drive=2., mix=.5; };
     static constexpr unsigned capacity=8192;
-    bool prepare(double fs) noexcept {
+    bool prepare(double fs, bool boundedFeedback = false) noexcept {
         if (!std::isfinite(fs)||fs<8000||fs>192000) return false;
-        rate_=fs; alpha_=1.-std::exp(-1./(.01*fs)); reset(); return true;
+        boundedFeedback_=boundedFeedback; rate_=fs; alpha_=1.-std::exp(-1./(.01*fs)); reset(); return true;
     }
     void reset() noexcept { for(auto& c:history_) c.fill(0.); head_=0; phase_=0.; current_=target_; }
     bool setTarget(const Controls& p) noexcept {
@@ -32,10 +32,28 @@ public:
             const auto a=(head_+capacity-k)%capacity,b=(a+capacity-1)%capacity;
             wet[c]=(1.-f)*history_[c][a]+f*history_[c][b];
         }
+        double feedback[2]{};
         for(unsigned c=0;c<2;++c){
             const double v=(1.-current_.cross)*wet[c]+current_.cross*wet[1-c];
             // Convex crossfeed and unity-slope bounded color; gain magnitude <= .92.
-            history_[c][head_]=safe(x[c]+current_.feedback*std::tanh(current_.drive*v)/current_.drive);
+            feedback[c]=current_.feedback*std::tanh(current_.drive*v)/current_.drive;
+        }
+        double gain=1.;
+        if(boundedFeedback_){
+            // Largest common nonnegative gain fitting both feedback writes inside [-1,1].
+            // Preserve the relative feedback vector; never attenuate the dry path.
+            for(unsigned c=0;c<2;++c){
+                const double f=feedback[c];
+                if(f!=0.){
+                    const double margin=std::max(0.,1.-std::copysign(1.,f)*x[c]);
+                    if(margin<std::abs(f))gain=std::min(gain,margin/std::abs(f));
+                }
+            }
+        }
+        for(unsigned c=0;c<2;++c){
+            const double v=x[c]+gain*feedback[c];
+            // Clamp only the experimental history (also handles out-of-range dry inputs).
+            history_[c][head_]=safe(boundedFeedback_?std::clamp(v,-1.,1.):v);
         }
         head_=(head_+1)%capacity;phase_+=tau*current_.rate/rate_;if(phase_>=tau)phase_-=tau;
         return {(1.-current_.mix)*x[0]+current_.mix*wet[0],(1.-current_.mix)*x[1]+current_.mix*wet[1]};
@@ -43,6 +61,7 @@ public:
 private:
     static double safe(double v) noexcept {return std::isfinite(v)&&std::abs(v)>=1e-25?std::clamp(v,-8.,8.):0.;}
     double rate_=48000.,alpha_=1.-std::exp(-1./480.),phase_=0.; unsigned head_=0;
+    bool boundedFeedback_=false;
     Controls current_{},target_{};std::array<std::array<double,capacity>,2> history_{};
 };
 }

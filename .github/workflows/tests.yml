@@ -451,6 +451,14 @@ jobs:
           g++ -std=c++17 -O1 -g -ffp-contract=off -UNDEBUG -Wall -Wextra -Werror -fsanitize=address,undefined -fno-omit-frame-pointer -no-pie tests/test_stateful_stereo.cpp -o /tmp/skell_stateful_san
           /tmp/skell_stateful_san
 
+      - name: Linked feedback budget and repeat-aware control interaction
+        run: |
+          g++ -std=c++17 -O3 -Wall -Wextra -Werror -ffp-contract=off -UNDEBUG tests/test_feedback_budget.cpp -o /tmp/skell_feedback
+          /tmp/skell_feedback
+          g++ -std=c++17 -O1 -g -Wall -Wextra -Werror -ffp-contract=off -UNDEBUG -fsanitize=address,undefined -fno-omit-frame-pointer -no-pie tests/test_feedback_budget.cpp -o /tmp/skell_feedback_san
+          /tmp/skell_feedback_san
+          OPENBLAS_NUM_THREADS=1 PYTHONPATH=. python benchmarks/control_interaction_bench.py > /tmp/skell_control_interaction.json
+
   windows-owned-vst3-host:
     runs-on: windows-latest
     timeout-minutes: 50
