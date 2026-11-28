@@ -500,7 +500,7 @@ jobs:
         run: |
           node benchmarks/all_target_evidence.mjs
           cd benchmarks/vmr_corpus
-          python -m unittest -v test_vmr_archive_audit.py test_vmr_scope_census.py
+          python -m unittest -v test_vmr_archive_audit.py test_vmr_scope_census.py test_family_audit
 
   windows-owned-vst3-host:
     runs-on: windows-latest
