@@ -1,0 +1,99 @@
+{
+  "scope": "independent native clipping and offline stereo experiment; no vendor audio or listening approval",
+  "tone_conditions": 45,
+  "clipped_conditions": 30,
+  "clip": {
+    "1": {
+      "alias_improved": 30,
+      "median_alias_delta_db": -6.601820322375875,
+      "worst_fundamental_delta_db": -7.841721038766365,
+      "waveform_improved": 18,
+      "joint_gate_pass": 6,
+      "recording_error_ratios": [
+        6.7735195202014005,
+        3.580865936030688,
+        12.772612489804931,
+        3.1052475555251178,
+        7.695513802005663,
+        2.982690632523844
+      ]
+    },
+    "2": {
+      "alias_improved": 30,
+      "median_alias_delta_db": -15.815867066005202,
+      "worst_fundamental_delta_db": -0.8783169885774686,
+      "waveform_improved": 9,
+      "joint_gate_pass": 12,
+      "recording_error_ratios": [
+        10.909763338653471,
+        5.412582879626057,
+        21.245561679082652,
+        5.417802619812379,
+        14.995575349687162,
+        5.7120497337976905
+      ]
+    },
+    "4": {
+      "alias_improved": 30,
+      "median_alias_delta_db": -21.934976378711827,
+      "worst_fundamental_delta_db": -0.1934535532415822,
+      "waveform_improved": 6,
+      "joint_gate_pass": 24,
+      "recording_error_ratios": [
+        11.915230676599647,
+        5.946520926745025,
+        23.550345598103537,
+        5.957498308886933,
+        16.365456665649408,
+        6.293933591604209
+      ]
+    }
+  },
+  "stereo": {
+    "cases": 18,
+    "normalized_source_peak": 0.9,
+    "baseline_median_mono_relative_error": 0.23960674602971482,
+    "max_candidate_mono_relative_error": 3.273566751850319e-17,
+    "max_native_oracle_error": 0.0,
+    "unbounded_sample_overload_cases": 15,
+    "bounded_sample_overload_cases": 0,
+    "max_bounded_sample_peak": 0.95,
+    "max_16x_estimated_peak": 1.1772301560048204,
+    "estimated_16x_overload_cases": 4,
+    "source_peak_estimates_16x": [
+      0.9094309528180732,
+      0.9010951845250327,
+      0.9555254491792032
+    ],
+    "minimum_side_rms_delta_db": -0.2074383391030787,
+    "minimum_correlation": 0.7983536325902677
+  },
+  "recording_sources": [
+    {
+      "index": 0,
+      "sha256": "59fa28533fff88701aec7df31badf1c1b2741b834756d56bb7da6dbe977894a9",
+      "rate": 44100,
+      "excerpt_seconds": 4
+    },
+    {
+      "index": 1,
+      "sha256": "614283015cb49a7e4f5e16edf05075582e558632f0fd43b5f69050461d21be37",
+      "rate": 44100,
+      "excerpt_seconds": 4
+    },
+    {
+      "index": 2,
+      "sha256": "d2d36f2208f6bfa31874b94c159a9a87193a56db2170a19174e3bc3ad5217c3c",
+      "rate": 44100,
+      "excerpt_seconds": 4
+    }
+  ],
+  "tested_git_blob_sha1": {
+    "benchmarks/milestone_signal_gates.py": "ff19c908f16b116537711a18ad012edcff0cfcc1",
+    "experiments/BalancedDoubler.h": "afc25f6fcf8fcc2662e8a793d230460f0c3f7416",
+    "experiments/IntervalClip.cpp": "c64cf809d1ccd7345b2f9412b0ccc70297897700",
+    "experiments/IntervalClip.h": "4aa273d862f43bbaa22ef106ee9b891c0af63aaf",
+    "tests/test_balanced_doubler.cpp": "5573438cb065d14eb0d66f488807472d4ba03134",
+    "tests/test_interval_clip.cpp": "5cc8aeb0a3c381b98ebc2919b15f9c71ae00edaf"
+  }
+}

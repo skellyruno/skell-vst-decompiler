@@ -1,0 +1,16 @@
+{
+  "name": "WaveShell1-VST3 15.0_x64.vst3",
+  "sha256": "a3fb233756abe58c87dbf5ee13ee44dba83322dba767e85161659b310fde28d8",
+  "bytes": 9779416,
+  "machine": "0x8664",
+  "format": "PE32+",
+  "dll": true,
+  "sections": 6,
+  "executable_sections": 1,
+  "named_exports": 3,
+  "exception_directory_mapped": true,
+  "unwind_records_raw": 23307,
+  "entry_in_executable_section": true,
+  "image_size": 9871360,
+  "scope": "Shell only, no IR1 processor identity or DSP claim."
+}
