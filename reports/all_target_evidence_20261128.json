@@ -1,0 +1,1457 @@
+{
+  "schema": 1,
+  "scope": "Historical exact-fingerprint evidence reconciliation, not new binary disassembly or runtime identification",
+  "stats": {
+    "planning_targets": 47,
+    "core_modules": 44,
+    "dependency_reports": 44,
+    "nonempty_dependency_scopes": 41,
+    "nonempty_flow_scopes": 15,
+    "nonempty_decoder_replay_scopes": 15,
+    "wrapper_candidates": 31,
+    "arithmetic_survey_modules": 8,
+    "state_checkpoint_modules": 6,
+    "parameter_navigation_modules": 3,
+    "named_reader_candidates": 0,
+    "completed_control_maps": 0,
+    "completed_host_behavior": 0,
+    "identity_conflicts": 0,
+    "noncorpus_rows": 3,
+    "unresolved_transfer_historical": 854,
+    "historical_boundary_conflicts": 90,
+    "historical_guarded_candidates": 692
+  },
+  "modules": [
+    {
+      "name": "A1TriggerGate-x64.vst3",
+      "binary_sha256": "83a50c120301173e1aec1e537fa131b460d593fc7141fb4f39c8e813d99dabfc",
+      "identity_scope": "historical module fingerprint",
+      "unwind_records": 12143,
+      "evidence": {
+        "dependency": {
+          "reported_name": "A1TriggerGate-x64.vst3",
+          "scopes": 2,
+          "ordinary_imports": 354,
+          "local_entry": 64,
+          "import_boundary": 0
+        },
+        "control_flow": {
+          "reported_name": "A1TriggerGate-x64.vst3",
+          "scopes": 6,
+          "indirect_sites": 2,
+          "decoder_disagreements": 22
+        },
+        "decoder_replay": {
+          "reported_name": "A1TriggerGate-x64.vst3",
+          "scopes": 6,
+          "remaining_disagreements": 3,
+          "memory_dynamic": 2,
+          "register_dynamic": 0
+        },
+        "parameter_navigation": {
+          "reported_name": "A1TriggerGate-x64(1).vst3",
+          "references": 27,
+          "reader_candidates": 0,
+          "uncovered_sites": 50
+        }
+      },
+      "control_map_verified": false,
+      "host_behavior_verified": false,
+      "next_gate": "qualified public parameter captures and held-out response",
+      "manifest_name_listed": false
+    },
+    {
+      "name": "AirEQAir.epl",
+      "binary_sha256": "c75499749848d64aa9a72298204087d5a78f685e7d960beacecd6644d9e3136b",
+      "identity_scope": "historical module fingerprint",
+      "unwind_records": 21418,
+      "evidence": {
+        "dependency": {
+          "reported_name": "AirEQAir.epl",
+          "scopes": 2,
+          "ordinary_imports": 619,
+          "local_entry": 8,
+          "import_boundary": 0
+        },
+        "control_flow": {
+          "reported_name": "AirEQAir.epl",
+          "scopes": 3,
+          "indirect_sites": 0,
+          "decoder_disagreements": 3
+        },
+        "decoder_replay": {
+          "reported_name": "AirEQAir.epl",
+          "scopes": 3,
+          "remaining_disagreements": 0,
+          "memory_dynamic": 0,
+          "register_dynamic": 0
+        },
+        "wrapper": {
+          "reported_name": "AirEQAir.epl",
+          "candidate_wrappers": 2,
+          "load_candidates": 5
+        }
+      },
+      "control_map_verified": false,
+      "host_behavior_verified": false,
+      "next_gate": "qualified public parameter captures and held-out response",
+      "manifest_name_listed": true
+    },
+    {
+      "name": "AirEQEarth.epl",
+      "binary_sha256": "e5b254ee4173e142b6822e807cee916b745b32b5ae5f38e24814e7c8b7c875f7",
+      "identity_scope": "historical module fingerprint",
+      "unwind_records": 19403,
+      "evidence": {
+        "dependency": {
+          "reported_name": "AirEQEarth.epl",
+          "scopes": 2,
+          "ordinary_imports": 619,
+          "local_entry": 8,
+          "import_boundary": 0
+        },
+        "control_flow": {
+          "reported_name": "AirEQEarth.epl",
+          "scopes": 1,
+          "indirect_sites": 0,
+          "decoder_disagreements": 7
+        },
+        "decoder_replay": {
+          "reported_name": "AirEQEarth.epl",
+          "scopes": 1,
+          "remaining_disagreements": 0,
+          "memory_dynamic": 6,
+          "register_dynamic": 0
+        },
+        "wrapper": {
+          "reported_name": "AirEQEarth.epl",
+          "candidate_wrappers": 2,
+          "load_candidates": 5
+        }
+      },
+      "control_map_verified": false,
+      "host_behavior_verified": false,
+      "next_gate": "qualified public parameter captures and held-out response",
+      "manifest_name_listed": true
+    },
+    {
+      "name": "Auburn Sounds Panagement 2-64.vst3",
+      "binary_sha256": "2a18419eff9338b67d22049dc6b7b628e7b420bf48850e66ed5dee7a7c398f25",
+      "identity_scope": "historical module fingerprint",
+      "unwind_records": 2796,
+      "evidence": {
+        "dependency": {
+          "reported_name": "Auburn Sounds Panagement 2-64.vst3",
+          "scopes": 5,
+          "ordinary_imports": 195,
+          "local_entry": 68,
+          "import_boundary": 8
+        },
+        "control_flow": {
+          "reported_name": "Auburn Sounds Panagement 2-64.vst3",
+          "scopes": 5,
+          "indirect_sites": 0,
+          "decoder_disagreements": 4
+        },
+        "decoder_replay": {
+          "reported_name": "Auburn Sounds Panagement 2-64.vst3",
+          "scopes": 5,
+          "remaining_disagreements": 4,
+          "memory_dynamic": 0,
+          "register_dynamic": 0
+        },
+        "arithmetic_survey": {
+          "reported_name": "Auburn Sounds Panagement 2-64.vst3",
+          "sampled_extents": 72,
+          "remaining_high_arithmetic": 43
+        },
+        "state_checkpoints": {
+          "reported_name": "Auburn Sounds Panagement 2-64.vst3",
+          "scopes": 5,
+          "verified_sites": 40,
+          "unverified_sites": 0
+        }
+      },
+      "control_map_verified": false,
+      "host_behavior_verified": false,
+      "next_gate": "qualified public parameter captures and held-out response",
+      "manifest_name_listed": false
+    },
+    {
+      "name": "Auto-Key.vst3",
+      "binary_sha256": "5b75ab74781e4108b09d035a4a140e714da648968d64114f9337d76598a42dbc",
+      "identity_scope": "historical module fingerprint",
+      "unwind_records": 24483,
+      "evidence": {
+        "dependency": {
+          "reported_name": "Auto-Key.vst3",
+          "scopes": 0,
+          "ordinary_imports": 304,
+          "local_entry": 0,
+          "import_boundary": 0
+        }
+      },
+      "control_map_verified": false,
+      "host_behavior_verified": false,
+      "next_gate": "processor identity and public host control inventory",
+      "manifest_name_listed": false
+    },
+    {
+      "name": "Blackbird Studio.epl",
+      "binary_sha256": "44bee8e698af4a7c48f9de78bf0110d629c215aa66c999d01bd76f9d041d9a3d",
+      "identity_scope": "historical module fingerprint",
+      "unwind_records": 20221,
+      "evidence": {
+        "dependency": {
+          "reported_name": "Blackbird Studio.epl",
+          "scopes": 2,
+          "ordinary_imports": 621,
+          "local_entry": 8,
+          "import_boundary": 0
+        },
+        "wrapper": {
+          "reported_name": "Blackbird Studio.epl",
+          "candidate_wrappers": 2,
+          "load_candidates": 5
+        }
+      },
+      "control_map_verified": false,
+      "host_behavior_verified": false,
+      "next_gate": "independent public control sweep; distinguish wrapper from active processor",
+      "manifest_name_listed": true
+    },
+    {
+      "name": "Brauer Motion.dll",
+      "binary_sha256": "8d76785017eb57c3cdab85a964bf559706450800159e65e84fdce377c541f2e5",
+      "identity_scope": "historical module fingerprint",
+      "unwind_records": 1631,
+      "evidence": {
+        "dependency": {
+          "reported_name": "Brauer Motion.dll",
+          "scopes": 8,
+          "ordinary_imports": 1120,
+          "local_entry": 146,
+          "import_boundary": 36
+        },
+        "control_flow": {
+          "reported_name": "Brauer Motion.dll",
+          "scopes": 8,
+          "indirect_sites": 64,
+          "decoder_disagreements": 75
+        },
+        "decoder_replay": {
+          "reported_name": "Brauer Motion.dll",
+          "scopes": 8,
+          "remaining_disagreements": 0,
+          "memory_dynamic": 61,
+          "register_dynamic": 3
+        },
+        "state_checkpoints": {
+          "reported_name": "Brauer Motion.dll",
+          "scopes": 5,
+          "verified_sites": 11,
+          "unverified_sites": 2
+        }
+      },
+      "control_map_verified": false,
+      "host_behavior_verified": false,
+      "next_gate": "qualified public parameter captures and held-out response",
+      "manifest_name_listed": false
+    },
+    {
+      "name": "Classic Instruments.epl",
+      "binary_sha256": "12fe5020e71374ff14e3f3aba553a578718de886024445733bcfc148142f52f6",
+      "identity_scope": "historical module fingerprint",
+      "unwind_records": 21066,
+      "evidence": {
+        "dependency": {
+          "reported_name": "Classic Instruments.epl",
+          "scopes": 2,
+          "ordinary_imports": 621,
+          "local_entry": 8,
+          "import_boundary": 0
+        },
+        "wrapper": {
+          "reported_name": "Classic Instruments.epl",
+          "candidate_wrappers": 2,
+          "load_candidates": 5
+        }
+      },
+      "control_map_verified": false,
+      "host_behavior_verified": false,
+      "next_gate": "independent public control sweep; distinguish wrapper from active processor",
+      "manifest_name_listed": true
+    },
+    {
+      "name": "CS-EQ.epl",
+      "binary_sha256": "a4a8c92d6ea80acc16a314b23cf727c0bd86cb92a40351efb03f6892605571d0",
+      "identity_scope": "historical module fingerprint",
+      "unwind_records": 19499,
+      "evidence": {
+        "dependency": {
+          "reported_name": "CS-EQ.epl",
+          "scopes": 2,
+          "ordinary_imports": 620,
+          "local_entry": 8,
+          "import_boundary": 0
+        },
+        "wrapper": {
+          "reported_name": "CS-EQ.epl",
+          "candidate_wrappers": 2,
+          "load_candidates": 5
+        }
+      },
+      "control_map_verified": false,
+      "host_behavior_verified": false,
+      "next_gate": "independent public control sweep; distinguish wrapper from active processor",
+      "manifest_name_listed": true
+    },
+    {
+      "name": "CS-Lift.epl",
+      "binary_sha256": "62ae20d8bbb4ec84960aca0325fdb61e5f551ff83943bb633759d4561f8b7ae6",
+      "identity_scope": "historical module fingerprint",
+      "unwind_records": 19397,
+      "evidence": {
+        "dependency": {
+          "reported_name": "CS-Lift.epl",
+          "scopes": 2,
+          "ordinary_imports": 620,
+          "local_entry": 8,
+          "import_boundary": 0
+        },
+        "wrapper": {
+          "reported_name": "CS-Lift.epl",
+          "candidate_wrappers": 2,
+          "load_candidates": 5
+        }
+      },
+      "control_map_verified": false,
+      "host_behavior_verified": false,
+      "next_gate": "independent public control sweep; distinguish wrapper from active processor",
+      "manifest_name_listed": true
+    },
+    {
+      "name": "Custom Opto.epl",
+      "binary_sha256": "e697454a539b54b6a610d486bac0fef0bd8f04295da020d6b6f196a44dc55bd3",
+      "identity_scope": "historical module fingerprint",
+      "unwind_records": 19861,
+      "evidence": {
+        "dependency": {
+          "reported_name": "Custom Opto.epl",
+          "scopes": 2,
+          "ordinary_imports": 625,
+          "local_entry": 8,
+          "import_boundary": 0
+        },
+        "wrapper": {
+          "reported_name": "Custom Opto.epl",
+          "candidate_wrappers": 2,
+          "load_candidates": 5
+        }
+      },
+      "control_map_verified": false,
+      "host_behavior_verified": false,
+      "next_gate": "independent public control sweep; distinguish wrapper from active processor",
+      "manifest_name_listed": true
+    },
+    {
+      "name": "DeeDoubler.vst3",
+      "binary_sha256": "0fca35f1e73496a967fb871b83efcbf17de825e574e1a943bb2cd7bb28d3a56c",
+      "identity_scope": "historical module fingerprint",
+      "unwind_records": 18343,
+      "evidence": {
+        "dependency": {
+          "reported_name": "DeeDoubler.vst3",
+          "scopes": 6,
+          "ordinary_imports": 377,
+          "local_entry": 17,
+          "import_boundary": 0
+        },
+        "control_flow": {
+          "reported_name": "DeeDoubler.vst3",
+          "scopes": 10,
+          "indirect_sites": 2,
+          "decoder_disagreements": 72
+        },
+        "decoder_replay": {
+          "reported_name": "DeeDoubler.vst3",
+          "scopes": 10,
+          "remaining_disagreements": 1,
+          "memory_dynamic": 2,
+          "register_dynamic": 0
+        },
+        "arithmetic_survey": {
+          "reported_name": "DeeDoubler.vst3",
+          "sampled_extents": 36,
+          "remaining_high_arithmetic": 24
+        },
+        "state_checkpoints": {
+          "reported_name": "DeeDoubler.vst3",
+          "scopes": 6,
+          "verified_sites": 20,
+          "unverified_sites": 1
+        }
+      },
+      "control_map_verified": false,
+      "host_behavior_verified": false,
+      "next_gate": "qualified public parameter captures and held-out response",
+      "manifest_name_listed": false
+    },
+    {
+      "name": "FG-116 Modern.epl",
+      "binary_sha256": "6782b73fb9d4a3c1dade5406fe6ea1bead30699529082ea9f9a8dfe04056a664",
+      "identity_scope": "historical module fingerprint",
+      "unwind_records": 20150,
+      "evidence": {
+        "dependency": {
+          "reported_name": "FG-116 Modern.epl",
+          "scopes": 2,
+          "ordinary_imports": 620,
+          "local_entry": 8,
+          "import_boundary": 0
+        },
+        "wrapper": {
+          "reported_name": "FG-116 Modern.epl",
+          "candidate_wrappers": 2,
+          "load_candidates": 5
+        }
+      },
+      "control_map_verified": false,
+      "host_behavior_verified": false,
+      "next_gate": "independent public control sweep; distinguish wrapper from active processor",
+      "manifest_name_listed": true
+    },
+    {
+      "name": "FG-116 Vintage.epl",
+      "binary_sha256": "6e80b5108f805a0c4ee11fce56d56f149dc4a449c575108e5249e848a4638e7f",
+      "identity_scope": "historical module fingerprint",
+      "unwind_records": 20154,
+      "evidence": {
+        "dependency": {
+          "reported_name": "FG-116 Vintage.epl",
+          "scopes": 2,
+          "ordinary_imports": 621,
+          "local_entry": 8,
+          "import_boundary": 0
+        },
+        "wrapper": {
+          "reported_name": "FG-116 Vintage.epl",
+          "candidate_wrappers": 2,
+          "load_candidates": 5
+        }
+      },
+      "control_map_verified": false,
+      "host_behavior_verified": false,
+      "next_gate": "independent public control sweep; distinguish wrapper from active processor",
+      "manifest_name_listed": true
+    },
+    {
+      "name": "FG-116.epl",
+      "binary_sha256": "1cf796db09bc6ce3455d3fa3506614fa990374fc2f2642ff8fc9c40e626dfbf2",
+      "identity_scope": "historical module fingerprint",
+      "unwind_records": 20110,
+      "evidence": {
+        "dependency": {
+          "reported_name": "FG-116.epl",
+          "scopes": 2,
+          "ordinary_imports": 620,
+          "local_entry": 8,
+          "import_boundary": 0
+        },
+        "control_flow": {
+          "reported_name": "FG-116.epl",
+          "scopes": 2,
+          "indirect_sites": 0,
+          "decoder_disagreements": 65
+        },
+        "decoder_replay": {
+          "reported_name": "FG-116.epl",
+          "scopes": 2,
+          "remaining_disagreements": 1,
+          "memory_dynamic": 0,
+          "register_dynamic": 0
+        },
+        "wrapper": {
+          "reported_name": "FG-116.epl",
+          "candidate_wrappers": 2,
+          "load_candidates": 5
+        }
+      },
+      "control_map_verified": false,
+      "host_behavior_verified": false,
+      "next_gate": "qualified public parameter captures and held-out response",
+      "manifest_name_listed": true
+    },
+    {
+      "name": "FG-2A.epl",
+      "binary_sha256": "6b365ee15dbb94efb9d97b76923445f4ad4f3740194e21363cd9ffbe8df8d573",
+      "identity_scope": "historical module fingerprint",
+      "unwind_records": 19781,
+      "evidence": {
+        "dependency": {
+          "reported_name": "FG-2A.epl",
+          "scopes": 2,
+          "ordinary_imports": 624,
+          "local_entry": 8,
+          "import_boundary": 0
+        },
+        "control_flow": {
+          "reported_name": "FG-2A.epl",
+          "scopes": 4,
+          "indirect_sites": 0,
+          "decoder_disagreements": 193
+        },
+        "decoder_replay": {
+          "reported_name": "FG-2A.epl",
+          "scopes": 4,
+          "remaining_disagreements": 3,
+          "memory_dynamic": 0,
+          "register_dynamic": 0
+        },
+        "wrapper": {
+          "reported_name": "FG-2A.epl",
+          "candidate_wrappers": 2,
+          "load_candidates": 5
+        },
+        "arithmetic_survey": {
+          "reported_name": "FG-2A.epl",
+          "sampled_extents": 36,
+          "remaining_high_arithmetic": 20
+        }
+      },
+      "control_map_verified": false,
+      "host_behavior_verified": false,
+      "next_gate": "qualified public parameter captures and held-out response",
+      "manifest_name_listed": true
+    },
+    {
+      "name": "FG-401.epl",
+      "binary_sha256": "0cc3444f095ccf4aa751f653e6aceb484d7bfaea73df30ccb68a7f2fccf46ef6",
+      "identity_scope": "historical module fingerprint",
+      "unwind_records": 20020,
+      "evidence": {
+        "dependency": {
+          "reported_name": "FG-401.epl",
+          "scopes": 2,
+          "ordinary_imports": 621,
+          "local_entry": 8,
+          "import_boundary": 0
+        },
+        "control_flow": {
+          "reported_name": "FG-401.epl",
+          "scopes": 0,
+          "indirect_sites": 0,
+          "decoder_disagreements": 0
+        },
+        "decoder_replay": {
+          "reported_name": "FG-401.epl",
+          "scopes": 0,
+          "remaining_disagreements": 0,
+          "memory_dynamic": 0,
+          "register_dynamic": 0
+        },
+        "wrapper": {
+          "reported_name": "FG-401.epl",
+          "candidate_wrappers": 2,
+          "load_candidates": 5
+        }
+      },
+      "control_map_verified": false,
+      "host_behavior_verified": false,
+      "next_gate": "independent public control sweep; distinguish wrapper from active processor",
+      "manifest_name_listed": true
+    },
+    {
+      "name": "FG-73.epl",
+      "binary_sha256": "b5204a61666943438690994b19ed52747de754aa0b6f741fe36a18df43053746",
+      "identity_scope": "historical module fingerprint",
+      "unwind_records": 19649,
+      "evidence": {
+        "dependency": {
+          "reported_name": "FG-73.epl",
+          "scopes": 2,
+          "ordinary_imports": 619,
+          "local_entry": 8,
+          "import_boundary": 0
+        },
+        "wrapper": {
+          "reported_name": "FG-73.epl",
+          "candidate_wrappers": 2,
+          "load_candidates": 5
+        }
+      },
+      "control_map_verified": false,
+      "host_behavior_verified": false,
+      "next_gate": "independent public control sweep; distinguish wrapper from active processor",
+      "manifest_name_listed": true
+    },
+    {
+      "name": "FG-76.epl",
+      "binary_sha256": "1b4180667292124de2b2c64b20c581d2eb752ebffbb526c4d31c1ad9d1b237d8",
+      "identity_scope": "historical module fingerprint",
+      "unwind_records": 20171,
+      "evidence": {
+        "dependency": {
+          "reported_name": "FG-76.epl",
+          "scopes": 2,
+          "ordinary_imports": 619,
+          "local_entry": 8,
+          "import_boundary": 0
+        },
+        "wrapper": {
+          "reported_name": "FG-76.epl",
+          "candidate_wrappers": 2,
+          "load_candidates": 5
+        }
+      },
+      "control_map_verified": false,
+      "host_behavior_verified": false,
+      "next_gate": "independent public control sweep; distinguish wrapper from active processor",
+      "manifest_name_listed": true
+    },
+    {
+      "name": "FG-A.epl",
+      "binary_sha256": "badeddab00efec8f803a56f6dd00a3cec7a7204d7ac3ba4793c095dbbb11c3cb",
+      "identity_scope": "historical module fingerprint",
+      "unwind_records": 19733,
+      "evidence": {
+        "dependency": {
+          "reported_name": "FG-A.epl",
+          "scopes": 2,
+          "ordinary_imports": 620,
+          "local_entry": 8,
+          "import_boundary": 0
+        },
+        "wrapper": {
+          "reported_name": "FG-A.epl",
+          "candidate_wrappers": 2,
+          "load_candidates": 5
+        }
+      },
+      "control_map_verified": false,
+      "host_behavior_verified": false,
+      "next_gate": "independent public control sweep; distinguish wrapper from active processor",
+      "manifest_name_listed": true
+    },
+    {
+      "name": "FG-Bomber.epl",
+      "binary_sha256": "fb42be0d32d2c661da652f41efd0c51e530b29d3a25aab2cd46f509fa3ddfa2c",
+      "identity_scope": "historical module fingerprint",
+      "unwind_records": 20102,
+      "evidence": {
+        "dependency": {
+          "reported_name": "FG-Bomber.epl",
+          "scopes": 2,
+          "ordinary_imports": 621,
+          "local_entry": 8,
+          "import_boundary": 0
+        },
+        "wrapper": {
+          "reported_name": "FG-Bomber.epl",
+          "candidate_wrappers": 2,
+          "load_candidates": 5
+        }
+      },
+      "control_map_verified": false,
+      "host_behavior_verified": false,
+      "next_gate": "independent public control sweep; distinguish wrapper from active processor",
+      "manifest_name_listed": true
+    },
+    {
+      "name": "FG-N.epl",
+      "binary_sha256": "e5a998d11bc57660fb7e500ad6805a2df1c0356650f43ce8eaefb8a4db9fc10b",
+      "identity_scope": "historical module fingerprint",
+      "unwind_records": 19796,
+      "evidence": {
+        "dependency": {
+          "reported_name": "FG-N.epl",
+          "scopes": 2,
+          "ordinary_imports": 620,
+          "local_entry": 8,
+          "import_boundary": 0
+        },
+        "wrapper": {
+          "reported_name": "FG-N.epl",
+          "candidate_wrappers": 2,
+          "load_candidates": 5
+        }
+      },
+      "control_map_verified": false,
+      "host_behavior_verified": false,
+      "next_gate": "independent public control sweep; distinguish wrapper from active processor",
+      "manifest_name_listed": true
+    },
+    {
+      "name": "FG-S.epl",
+      "binary_sha256": "9c28aaba2ee2dc61f00d9231b9c84f02e364d8a323a93ccab7b7a08956da9a45",
+      "identity_scope": "historical module fingerprint",
+      "unwind_records": 19887,
+      "evidence": {
+        "dependency": {
+          "reported_name": "FG-S.epl",
+          "scopes": 2,
+          "ordinary_imports": 620,
+          "local_entry": 8,
+          "import_boundary": 0
+        },
+        "wrapper": {
+          "reported_name": "FG-S.epl",
+          "candidate_wrappers": 2,
+          "load_candidates": 5
+        }
+      },
+      "control_map_verified": false,
+      "host_behavior_verified": false,
+      "next_gate": "independent public control sweep; distinguish wrapper from active processor",
+      "manifest_name_listed": true
+    },
+    {
+      "name": "FG-Stress.epl",
+      "binary_sha256": "2509a6f3480481feb15a0fde97abcb4acccfc6fc936f55f5e8c88b7c98edcd26",
+      "identity_scope": "historical module fingerprint",
+      "unwind_records": 20224,
+      "evidence": {
+        "dependency": {
+          "reported_name": "FG-Stress.epl",
+          "scopes": 2,
+          "ordinary_imports": 620,
+          "local_entry": 8,
+          "import_boundary": 0
+        },
+        "wrapper": {
+          "reported_name": "FG-Stress.epl",
+          "candidate_wrappers": 2,
+          "load_candidates": 5
+        }
+      },
+      "control_map_verified": false,
+      "host_behavior_verified": false,
+      "next_gate": "independent public control sweep; distinguish wrapper from active processor",
+      "manifest_name_listed": true
+    },
+    {
+      "name": "Gate Classic.epl",
+      "binary_sha256": "c29d1d3a1d1a5047401613369bfa2df3492f3153ef134c0fa66c9c3d9cc92320",
+      "identity_scope": "historical module fingerprint",
+      "unwind_records": 20066,
+      "evidence": {
+        "dependency": {
+          "reported_name": "Gate Classic.epl",
+          "scopes": 2,
+          "ordinary_imports": 620,
+          "local_entry": 8,
+          "import_boundary": 0
+        },
+        "wrapper": {
+          "reported_name": "Gate Classic.epl",
+          "candidate_wrappers": 2,
+          "load_candidates": 5
+        }
+      },
+      "control_map_verified": false,
+      "host_behavior_verified": false,
+      "next_gate": "independent public control sweep; distinguish wrapper from active processor",
+      "manifest_name_listed": true
+    },
+    {
+      "name": "Gate Drums.epl",
+      "binary_sha256": "3a2d979be9e3a684ba4274b7f481d10dbef9754ee93a9f671d2cd1daeb8c30f3",
+      "identity_scope": "historical module fingerprint",
+      "unwind_records": 20112,
+      "evidence": {
+        "dependency": {
+          "reported_name": "Gate Drums.epl",
+          "scopes": 2,
+          "ordinary_imports": 621,
+          "local_entry": 8,
+          "import_boundary": 0
+        },
+        "wrapper": {
+          "reported_name": "Gate Drums.epl",
+          "candidate_wrappers": 2,
+          "load_candidates": 5
+        }
+      },
+      "control_map_verified": false,
+      "host_behavior_verified": false,
+      "next_gate": "independent public control sweep; distinguish wrapper from active processor",
+      "manifest_name_listed": true
+    },
+    {
+      "name": "Gem Dopamine-64.vst3",
+      "binary_sha256": "dc923f6507cc891e0417854178f1db2eb84965040aa661c9c144649548dffb6f",
+      "identity_scope": "historical module fingerprint",
+      "unwind_records": 35760,
+      "evidence": {
+        "dependency": {
+          "reported_name": "Gem Dopamine-64.vst3",
+          "scopes": 3,
+          "ordinary_imports": 449,
+          "local_entry": 28,
+          "import_boundary": 0
+        },
+        "control_flow": {
+          "reported_name": "Gem Dopamine-64.vst3",
+          "scopes": 3,
+          "indirect_sites": 0,
+          "decoder_disagreements": 5
+        },
+        "decoder_replay": {
+          "reported_name": "Gem Dopamine-64.vst3",
+          "scopes": 3,
+          "remaining_disagreements": 0,
+          "memory_dynamic": 0,
+          "register_dynamic": 0
+        },
+        "parameter_navigation": {
+          "reported_name": "Gem Dopamine-64.vst3",
+          "references": 1,
+          "reader_candidates": 0,
+          "uncovered_sites": 0
+        }
+      },
+      "control_map_verified": false,
+      "host_behavior_verified": false,
+      "next_gate": "qualified public parameter captures and held-out response",
+      "manifest_name_listed": false
+    },
+    {
+      "name": "Hollywood.epl",
+      "binary_sha256": "39e8a0b74093ee654dd2f7ce8aeee0b46f7279b19133226c3c952177863cf607",
+      "identity_scope": "historical module fingerprint",
+      "unwind_records": 20294,
+      "evidence": {
+        "dependency": {
+          "reported_name": "Hollywood.epl",
+          "scopes": 2,
+          "ordinary_imports": 621,
+          "local_entry": 8,
+          "import_boundary": 0
+        },
+        "wrapper": {
+          "reported_name": "Hollywood.epl",
+          "candidate_wrappers": 2,
+          "load_candidates": 5
+        }
+      },
+      "control_map_verified": false,
+      "host_behavior_verified": false,
+      "next_gate": "independent public control sweep; distinguish wrapper from active processor",
+      "manifest_name_listed": true
+    },
+    {
+      "name": "London.epl",
+      "binary_sha256": "f4ac602d67b03e8f13bcdb04841aba7159a43c4a8c113861e711ed0bd67d30ce",
+      "identity_scope": "historical module fingerprint",
+      "unwind_records": 20277,
+      "evidence": {
+        "dependency": {
+          "reported_name": "London.epl",
+          "scopes": 2,
+          "ordinary_imports": 621,
+          "local_entry": 8,
+          "import_boundary": 0
+        },
+        "wrapper": {
+          "reported_name": "London.epl",
+          "candidate_wrappers": 2,
+          "load_candidates": 5
+        }
+      },
+      "control_map_verified": false,
+      "host_behavior_verified": false,
+      "next_gate": "independent public control sweep; distinguish wrapper from active processor",
+      "manifest_name_listed": true
+    },
+    {
+      "name": "MB MixHead.vst3",
+      "binary_sha256": "9575f1a0cdc5152045c2f631a047648cacca6e49d7b515f6fd7994adc703075f",
+      "identity_scope": "historical module fingerprint",
+      "unwind_records": 10008,
+      "evidence": {
+        "dependency": {
+          "reported_name": "MB MixHead.vst3",
+          "scopes": 0,
+          "ordinary_imports": 447,
+          "local_entry": 0,
+          "import_boundary": 0
+        },
+        "arithmetic_survey": {
+          "reported_name": "MB MixHead.vst3",
+          "sampled_extents": 72,
+          "remaining_high_arithmetic": 47
+        }
+      },
+      "control_map_verified": false,
+      "host_behavior_verified": false,
+      "next_gate": "processor identity and public host control inventory",
+      "manifest_name_listed": false
+    },
+    {
+      "name": "MixWave DW Fearn VT-5.vst3",
+      "binary_sha256": "e90bef94adad1518c828d1a23704bd11d998c55c137939830beb4402e67c8e04",
+      "identity_scope": "historical module fingerprint",
+      "unwind_records": 24562,
+      "evidence": {
+        "dependency": {
+          "reported_name": "MixWave DW Fearn VT-5.vst3",
+          "scopes": 6,
+          "ordinary_imports": 917,
+          "local_entry": 216,
+          "import_boundary": 11
+        },
+        "control_flow": {
+          "reported_name": "MixWave DW Fearn VT-5.vst3",
+          "scopes": 6,
+          "indirect_sites": 25,
+          "decoder_disagreements": 278
+        },
+        "decoder_replay": {
+          "reported_name": "MixWave DW Fearn VT-5.vst3",
+          "scopes": 6,
+          "remaining_disagreements": 29,
+          "memory_dynamic": 14,
+          "register_dynamic": 11
+        },
+        "arithmetic_survey": {
+          "reported_name": "MixWave DW Fearn VT-5.vst3",
+          "sampled_extents": 72,
+          "remaining_high_arithmetic": 34
+        },
+        "state_checkpoints": {
+          "reported_name": "MixWave DW Fearn VT-5.vst3",
+          "scopes": 1,
+          "verified_sites": 9,
+          "unverified_sites": 0
+        }
+      },
+      "control_map_verified": false,
+      "host_behavior_verified": false,
+      "next_gate": "qualified public parameter captures and held-out response",
+      "manifest_name_listed": false
+    },
+    {
+      "name": "New York.epl",
+      "binary_sha256": "0258b5817750ad82c89dbee50bafdb41cad65edfcbd0d323a6a6124b3a2bccd1",
+      "identity_scope": "historical module fingerprint",
+      "unwind_records": 20286,
+      "evidence": {
+        "dependency": {
+          "reported_name": "New York.epl",
+          "scopes": 2,
+          "ordinary_imports": 621,
+          "local_entry": 8,
+          "import_boundary": 0
+        },
+        "wrapper": {
+          "reported_name": "New York.epl",
+          "candidate_wrappers": 2,
+          "load_candidates": 5
+        }
+      },
+      "control_map_verified": false,
+      "host_behavior_verified": false,
+      "next_gate": "independent public control sweep; distinguish wrapper from active processor",
+      "manifest_name_listed": true
+    },
+    {
+      "name": "Revival.epl",
+      "binary_sha256": "f486272dc9741a6e3ef3f393cd14ef6cebbc795e4f3ac8fa20a683fbeb146867",
+      "identity_scope": "historical module fingerprint",
+      "unwind_records": 19733,
+      "evidence": {
+        "dependency": {
+          "reported_name": "Revival.epl",
+          "scopes": 2,
+          "ordinary_imports": 621,
+          "local_entry": 8,
+          "import_boundary": 0
+        },
+        "wrapper": {
+          "reported_name": "Revival.epl",
+          "candidate_wrappers": 2,
+          "load_candidates": 5
+        }
+      },
+      "control_map_verified": false,
+      "host_behavior_verified": false,
+      "next_gate": "independent public control sweep; distinguish wrapper from active processor",
+      "manifest_name_listed": true
+    },
+    {
+      "name": "SSL Fusion Stereo Image.vst3",
+      "binary_sha256": "31de6c45f42af28bbb74d144c6dd3b9116f1d0d8c22a0eef508df37279b1eaf5",
+      "identity_scope": "historical module fingerprint",
+      "unwind_records": 18145,
+      "evidence": {
+        "dependency": {
+          "reported_name": "SSL Fusion Stereo Image.vst3",
+          "scopes": 4,
+          "ordinary_imports": 404,
+          "local_entry": 185,
+          "import_boundary": 0
+        },
+        "control_flow": {
+          "reported_name": "SSL Fusion Stereo Image.vst3",
+          "scopes": 8,
+          "indirect_sites": 20,
+          "decoder_disagreements": 384
+        },
+        "decoder_replay": {
+          "reported_name": "SSL Fusion Stereo Image.vst3",
+          "scopes": 8,
+          "remaining_disagreements": 20,
+          "memory_dynamic": 16,
+          "register_dynamic": 4
+        },
+        "arithmetic_survey": {
+          "reported_name": "SSL Fusion Stereo Image.vst3",
+          "sampled_extents": 72,
+          "remaining_high_arithmetic": 33
+        }
+      },
+      "control_map_verified": false,
+      "host_behavior_verified": false,
+      "next_gate": "qualified public parameter captures and held-out response",
+      "manifest_name_listed": false
+    },
+    {
+      "name": "StandardCLIP.vst3",
+      "binary_sha256": "000aff8f9983d55bcb91853c4639e2063185ca036039adaf1cc82bfb0abd7f8b",
+      "identity_scope": "historical module fingerprint",
+      "unwind_records": 21082,
+      "evidence": {
+        "dependency": {
+          "reported_name": "StandardCLIP.vst3",
+          "scopes": 4,
+          "ordinary_imports": 692,
+          "local_entry": 97,
+          "import_boundary": 0
+        },
+        "control_flow": {
+          "reported_name": "StandardCLIP.vst3",
+          "scopes": 4,
+          "indirect_sites": 16,
+          "decoder_disagreements": 15
+        },
+        "decoder_replay": {
+          "reported_name": "StandardCLIP.vst3",
+          "scopes": 4,
+          "remaining_disagreements": 4,
+          "memory_dynamic": 14,
+          "register_dynamic": 2
+        },
+        "arithmetic_survey": {
+          "reported_name": "StandardCLIP.vst3",
+          "sampled_extents": 36,
+          "remaining_high_arithmetic": 25
+        },
+        "state_checkpoints": {
+          "reported_name": "StandardCLIP.vst3",
+          "scopes": 1,
+          "verified_sites": 3,
+          "unverified_sites": 1
+        }
+      },
+      "control_map_verified": false,
+      "host_behavior_verified": false,
+      "next_gate": "qualified public parameter captures and held-out response",
+      "manifest_name_listed": false
+    },
+    {
+      "name": "The Monster.epl",
+      "binary_sha256": "6aae06918694f6d9197f396896adbe9c8af150289930c466d7361d2b01aff45b",
+      "identity_scope": "historical module fingerprint",
+      "unwind_records": 20052,
+      "evidence": {
+        "dependency": {
+          "reported_name": "The Monster.epl",
+          "scopes": 2,
+          "ordinary_imports": 621,
+          "local_entry": 8,
+          "import_boundary": 0
+        },
+        "wrapper": {
+          "reported_name": "The Monster.epl",
+          "candidate_wrappers": 2,
+          "load_candidates": 5
+        }
+      },
+      "control_map_verified": false,
+      "host_behavior_verified": false,
+      "next_gate": "independent public control sweep; distinguish wrapper from active processor",
+      "manifest_name_listed": true
+    },
+    {
+      "name": "Trackspacer25.vst3",
+      "binary_sha256": "f7dab96048b6d0def84b0be2395244f01e54dc71d6b99e769630fbe6c37b6242",
+      "identity_scope": "historical module fingerprint",
+      "unwind_records": 14013,
+      "evidence": {
+        "dependency": {
+          "reported_name": "Trackspacer25.vst3",
+          "scopes": 8,
+          "ordinary_imports": 367,
+          "local_entry": 142,
+          "import_boundary": 0
+        },
+        "control_flow": {
+          "reported_name": "Trackspacer25.vst3",
+          "scopes": 8,
+          "indirect_sites": 6,
+          "decoder_disagreements": 106
+        },
+        "decoder_replay": {
+          "reported_name": "Trackspacer25.vst3",
+          "scopes": 8,
+          "remaining_disagreements": 5,
+          "memory_dynamic": 6,
+          "register_dynamic": 0
+        },
+        "arithmetic_survey": {
+          "reported_name": "Trackspacer25.vst3",
+          "sampled_extents": 36,
+          "remaining_high_arithmetic": 20
+        },
+        "state_checkpoints": {
+          "reported_name": "Trackspacer25.vst3",
+          "scopes": 2,
+          "verified_sites": 23,
+          "unverified_sites": 0
+        }
+      },
+      "control_map_verified": false,
+      "host_behavior_verified": false,
+      "next_gate": "read-only evidence only; no recreation",
+      "manifest_name_listed": false,
+      "recreation_excluded": true
+    },
+    {
+      "name": "Trimmer.epl",
+      "binary_sha256": "5dbed8fad7ff3e79263d00108bdedf766ca83c88b103e5e3613bf6567f73bb0c",
+      "identity_scope": "historical module fingerprint",
+      "unwind_records": 19653,
+      "evidence": {
+        "dependency": {
+          "reported_name": "Trimmer.epl",
+          "scopes": 2,
+          "ordinary_imports": 619,
+          "local_entry": 8,
+          "import_boundary": 0
+        },
+        "wrapper": {
+          "reported_name": "Trimmer.epl",
+          "candidate_wrappers": 2,
+          "load_candidates": 5
+        }
+      },
+      "control_map_verified": false,
+      "host_behavior_verified": false,
+      "next_gate": "independent public control sweep; distinguish wrapper from active processor",
+      "manifest_name_listed": true
+    },
+    {
+      "name": "TVB Rack V2.vst3",
+      "binary_sha256": "cefaa0c08642093832b0cf9cd93fea791ebd8146dae395d310a2624610a8fff9",
+      "identity_scope": "historical module fingerprint",
+      "unwind_records": 34461,
+      "evidence": {
+        "dependency": {
+          "reported_name": "TVB Rack V2.vst3",
+          "scopes": 6,
+          "ordinary_imports": 761,
+          "local_entry": 72,
+          "import_boundary": 19
+        },
+        "control_flow": {
+          "reported_name": "TVB Rack V2.vst3",
+          "scopes": 20,
+          "indirect_sites": 2,
+          "decoder_disagreements": 195
+        },
+        "decoder_replay": {
+          "reported_name": "TVB Rack V2.vst3",
+          "scopes": 20,
+          "remaining_disagreements": 3,
+          "memory_dynamic": 0,
+          "register_dynamic": 0
+        },
+        "parameter_navigation": {
+          "reported_name": "TVB Rack V2.vst3",
+          "references": 32,
+          "reader_candidates": 0,
+          "uncovered_sites": 6
+        }
+      },
+      "control_map_verified": false,
+      "host_behavior_verified": false,
+      "next_gate": "qualified public parameter captures and held-out response",
+      "manifest_name_listed": false
+    },
+    {
+      "name": "U73b.epl",
+      "binary_sha256": "47d8393eddba99816151e47dd0538fa012a9ea8b39b4547ef9afd19d88472856",
+      "identity_scope": "historical module fingerprint",
+      "unwind_records": 21092,
+      "evidence": {
+        "dependency": {
+          "reported_name": "U73b.epl",
+          "scopes": 2,
+          "ordinary_imports": 626,
+          "local_entry": 8,
+          "import_boundary": 0
+        },
+        "wrapper": {
+          "reported_name": "U73b.epl",
+          "candidate_wrappers": 2,
+          "load_candidates": 5
+        }
+      },
+      "control_map_verified": false,
+      "host_behavior_verified": false,
+      "next_gate": "independent public control sweep; distinguish wrapper from active processor",
+      "manifest_name_listed": true
+    },
+    {
+      "name": "VCC Channel.epl",
+      "binary_sha256": "73747020e8996938b8e6fdff51004cff4ea85c95f992cbc8bc0d0896a80aad87",
+      "identity_scope": "historical module fingerprint",
+      "unwind_records": 20481,
+      "evidence": {
+        "dependency": {
+          "reported_name": "VCC Channel.epl",
+          "scopes": 2,
+          "ordinary_imports": 623,
+          "local_entry": 8,
+          "import_boundary": 0
+        },
+        "control_flow": {
+          "reported_name": "VCC Channel.epl",
+          "scopes": 3,
+          "indirect_sites": 8,
+          "decoder_disagreements": 14
+        },
+        "decoder_replay": {
+          "reported_name": "VCC Channel.epl",
+          "scopes": 3,
+          "remaining_disagreements": 1,
+          "memory_dynamic": 6,
+          "register_dynamic": 0
+        },
+        "wrapper": {
+          "reported_name": "VCC Channel.epl",
+          "candidate_wrappers": 2,
+          "load_candidates": 5
+        }
+      },
+      "control_map_verified": false,
+      "host_behavior_verified": false,
+      "next_gate": "qualified public parameter captures and held-out response",
+      "manifest_name_listed": true
+    },
+    {
+      "name": "VCC MixBuss.epl",
+      "binary_sha256": "fe077912d5396577fc6b32bcf0c4ba4b61d5e1f8089e961ce68dae22e1b0b500",
+      "identity_scope": "historical module fingerprint",
+      "unwind_records": 20282,
+      "evidence": {
+        "dependency": {
+          "reported_name": "VCC MixBuss.epl",
+          "scopes": 2,
+          "ordinary_imports": 623,
+          "local_entry": 8,
+          "import_boundary": 0
+        },
+        "wrapper": {
+          "reported_name": "VCC MixBuss.epl",
+          "candidate_wrappers": 2,
+          "load_candidates": 5
+        }
+      },
+      "control_map_verified": false,
+      "host_behavior_verified": false,
+      "next_gate": "independent public control sweep; distinguish wrapper from active processor",
+      "manifest_name_listed": true
+    },
+    {
+      "name": "VMC Classic Tubes.epl",
+      "binary_sha256": "df4635dda8db8c15a3f1c478e39f8814d21370f05fa84a64d4cc1fb57762e0ef",
+      "identity_scope": "historical module fingerprint",
+      "unwind_records": 20734,
+      "evidence": {
+        "dependency": {
+          "reported_name": "VMC Classic Tubes.epl",
+          "scopes": 2,
+          "ordinary_imports": 621,
+          "local_entry": 8,
+          "import_boundary": 0
+        },
+        "wrapper": {
+          "reported_name": "VMC Classic Tubes.epl",
+          "candidate_wrappers": 2,
+          "load_candidates": 5
+        }
+      },
+      "control_map_verified": false,
+      "host_behavior_verified": false,
+      "next_gate": "independent public control sweep; distinguish wrapper from active processor",
+      "manifest_name_listed": true
+    },
+    {
+      "name": "Waves StudioRack for OBS.dll",
+      "binary_sha256": "918cbd319b28d10ad72758476172549b402d69c06fe5d9b61f3a10665dde6067",
+      "identity_scope": "historical module fingerprint",
+      "unwind_records": 22424,
+      "evidence": {
+        "dependency": {
+          "reported_name": "Waves StudioRack for OBS.dll",
+          "scopes": 0,
+          "ordinary_imports": 831,
+          "local_entry": 0,
+          "import_boundary": 0
+        }
+      },
+      "control_map_verified": false,
+      "host_behavior_verified": false,
+      "next_gate": "processor identity and public host control inventory",
+      "manifest_name_listed": false
+    }
+  ],
+  "other_targets": [
+    {
+      "name": "Auto-Tune Evo",
+      "binary_sha256": "278d03b4a88fe6ef59b48e5c1f70bc921b3ae530ea672879ef2ae21f0ce873d5",
+      "identity_scope": "legacy x86 metadata, not active engine proof",
+      "control_map_verified": false,
+      "host_behavior_verified": false,
+      "next_gate": "legitimate compatible 32-bit host; public control inventory"
+    },
+    {
+      "name": "Fruity Flangus",
+      "binary_sha256": "a50a746189b267a682e63993249247a4ba73b3fbff01a7fd3d4070053ec1a0c1",
+      "identity_scope": "historical x64 legacy format factory metadata",
+      "control_map_verified": false,
+      "host_behavior_verified": false,
+      "next_gate": "authorized native host observations and public control inventory"
+    },
+    {
+      "name": "IR1",
+      "binary_sha256": null,
+      "container_sha256": "a3fb233756abe58c87dbf5ee13ee44dba83322dba767e85161659b310fde28d8",
+      "identity_scope": "WaveShell container only; IR1 processor fingerprint absent",
+      "control_map_verified": false,
+      "host_behavior_verified": false,
+      "next_gate": "identify licensed IR1 processor through supported host"
+    }
+  ],
+  "issues": [],
+  "outside_corpus": [
+    {
+      "source": "parameter_navigation",
+      "name": "Virtual Mix Rack.vst3",
+      "sha256": "8da77cc3d3e9935db56f56dabc586f1ff38dc1e667fa9ff6a9fbc2302f66c838"
+    },
+    {
+      "source": "parameter_navigation",
+      "name": "Skelly Master.vst3",
+      "sha256": "cc1945eecaefc53131b2d59ebe66c4da415549dae3bfc7bbfdce28abc87ab238"
+    },
+    {
+      "source": "parameter_navigation",
+      "name": "Skell-Flang.vst3",
+      "sha256": "7aa775fa9109971739404853e8685ac391df24e1ffc58f942bc39f1fc9bd44d1"
+    }
+  ],
+  "manifest_audit": {
+    "manifest_sha256": "57daa87973f349635e10dd4ed13b7ab76ba7355b790876f3aba0a5ad522a4ce9",
+    "archive_sha256_declared": "353f23373ac05d7b2121c313073f08c708e879d839115d4ce5d30657732f481e",
+    "declared_bytes": 795482157,
+    "part_size_sum": 795482157,
+    "parts": 4,
+    "engine_names": [
+      "AirEQAir.epl",
+      "AirEQEarth.epl",
+      "Blackbird Studio.epl",
+      "Classic Instruments.epl",
+      "CS-EQ.epl",
+      "CS-Lift.epl",
+      "Custom Opto.epl",
+      "FG-116 Modern.epl",
+      "FG-116 Vintage.epl",
+      "FG-116.epl",
+      "FG-2A.epl",
+      "FG-401.epl",
+      "FG-73.epl",
+      "FG-76.epl",
+      "FG-A.epl",
+      "FG-Bomber.epl",
+      "FG-N.epl",
+      "FG-S.epl",
+      "FG-Stress.epl",
+      "Gate Classic.epl",
+      "Gate Drums.epl",
+      "Hollywood.epl",
+      "London.epl",
+      "New York.epl",
+      "Revival.epl",
+      "The Monster.epl",
+      "Trimmer.epl",
+      "U73b.epl",
+      "VCC Channel.epl",
+      "VCC MixBuss.epl",
+      "VMC Classic Tubes.epl"
+    ],
+    "note": "Recovered Drive manifest only. Part bytes not downloaded, archive and individual engine SHA-256 not reverified.",
+    "matched_module_names": 31,
+    "missing_from_manifest": [],
+    "unmatched_manifest_names": []
+  },
+  "notes": [
+    "Transfer-triage totals are historical aggregate only: per-module rows lack fingerprints, so no name-only identity join.",
+    "Wrapper and arithmetic evidence is not active DSP identification.",
+    "No increase in earlier planning tiers; no authorized reference-host capture added.",
+    "IR1 container fingerprint comes from docs/IR_CONVOLUTION_RESEARCH_20261127.md."
+  ],
+  "source_git_blobs": {
+    "reports/native_scoped/corpus_unwind_state_provenance_2026_11_26.json": "533ceec2ace04803254c806e28c4ad51e1acc78f",
+    "reports/native_scoped/dependency_boundary_audit_2026_11_26.json": "0d815d54d5ff9874424eeead7c2a2556a9a50840",
+    "reports/native_scoped/dispatch_wrapper_leaf_2026_11_26.json": "ea7f6cca4f7f45266292069c2afc8d63a361d61d",
+    "reports/native_scoped/anchor_survey_2026_11_26.json": "9afc850fed883626302c2738e0d8c760d9a370c5",
+    "reports/native_scoped/processor_state_trace_2026_11_26.json": "3714dde2f8f8389a3ee6e202a8e20e26f70f8687",
+    "reports/native_scoped/parameter_navigation_summary.json": "7c6435584e5fb5392b67cddf0a6a98fb671d80a5",
+    "reports/evo_legacy_metadata_2026-11-24.json": "9836eaadec947b7cf1fe3c11fe3a25a253830deb",
+    "reports/flangus_intake_2026-11-24.json": "e6d48e7aba55656d5f5be4a8e75bbfe46a7f176b",
+    "reports/native_scoped/transfer_triage_2026_11_26.json": "2e1fd9991ba138dfd099a2864d23b6b11b8aaadc"
+  },
+  "baseline": "e23d7f15e80f6228dae522cdeff7d10677e25a04",
+  "tests_passed": 12,
+  "fresh_archive_validation": {
+    "report": "reports/native_scoped/vmr_archive_verified_20261128.json",
+    "raw_vmr_modules": 31,
+    "sha256_matches_prior_census": 31,
+    "exception_record_counts_match_prior_census": 31,
+    "exception_records": 623704,
+    "descriptor_count": 31,
+    "scope_survey": "reports/native_scoped/vmr_scope_survey_20261128.json",
+    "additional_surveyed_modules": 30,
+    "scoped_windows": 240,
+    "matching_instruction_sites": 109337,
+    "matching_fp_sites": 31900,
+    "shape_flagged_windows": 114,
+    "nonflagged_high_arithmetic_windows": 9,
+    "waveshell_report": "reports/native_scoped/waveshell_verified_20261128.json",
+    "note": "Shell fingerprint reverified, not IR1 engine identity. The ledger's historical metadata-only reconciliation is preserved above; fresh validation did not supply runtime control maps.",
+    "tested_git_blobs": {
+      "benchmarks/vmr_corpus/vmr_archive_audit.py": "536e0276eda9eeb4343a89ce9b19fada7d813174",
+      "benchmarks/vmr_corpus/test_vmr_archive_audit.py": "185c77fd59db11c65e110e39738a19e20dfb8772",
+      "benchmarks/vmr_corpus/vmr_scope_census.py": "de769bb845f9ec27839386a02e6f841532e2819b",
+      "benchmarks/vmr_corpus/test_vmr_scope_census.py": "7cec03448de3a5b540e61549597c357a7bab9126",
+      "benchmarks/vmr_corpus/vmr_scope_plan.tsv": "9c8a887c8647042e4d9a7a5238a228a81eed36c8",
+      "reports/native_scoped/vmr_archive_verified_20261128.json": "18f96a2cbe7b004c44ffe2e98ed0e403bea82db2",
+      "reports/native_scoped/waveshell_verified_20261128.json": "80870f4269bd09558cdf296d1f92aa87ed917e29",
+      "reports/native_scoped/vmr_scope_survey_20261128.json": "0965a1d3b0796421053a7a6fcecb7ba0475284b3",
+      "experiments/reconstruction_next/host_smoke.py": "5b972a9c9e280365032ac5f180df328990dd776f",
+      "experiments/reconstruction_next/vst3/Processor.cpp": "90b7071cac4fb2bc31d5074e22991e895b117623"
+    }
+  }
+}

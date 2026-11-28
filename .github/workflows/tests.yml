@@ -496,6 +496,12 @@ jobs:
           OPENBLAS_NUM_THREADS=1 python measure_chain.py /tmp/skell_causal.so /tmp/skell_causal_tones.json
           OPENBLAS_NUM_THREADS=1 python measure_formant.py /tmp/skell_formant.so /tmp/skell_formant_cases.json
 
+      - name: Reconcile all-target evidence and test owned segmented archive/decoder fixtures
+        run: |
+          node benchmarks/all_target_evidence.mjs
+          cd benchmarks/vmr_corpus
+          python -m unittest -v test_vmr_archive_audit.py test_vmr_scope_census.py
+
   windows-owned-vst3-host:
     runs-on: windows-latest
     timeout-minutes: 50
