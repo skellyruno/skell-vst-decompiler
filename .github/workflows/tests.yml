@@ -482,6 +482,20 @@ jobs:
           g++ -std=c++17 -O3 -Wall -Wextra -Werror -ffp-contract=off -shared -fPIC ReconstructionSide.cpp -o /tmp/skell_reconstruction.so
           OPENBLAS_NUM_THREADS=1 python measure.py /tmp/skell_reconstruction.so /tmp/skell_stage_tones.json
 
+      - name: Causal clip, phase-parallel stereo and known-pole formant regression
+        run: |
+          cd experiments/reconstruction_next
+          for test in native formant; do
+            g++ -std=c++17 -O3 -Wall -Wextra -Werror -ffp-contract=off -UNDEBUG "test_${test}.cpp" -o "/tmp/skell_causal_${test}"
+            "/tmp/skell_causal_${test}"
+            g++ -std=c++17 -O1 -g -Wall -Wextra -Werror -ffp-contract=off -UNDEBUG -fsanitize=address,undefined -fno-omit-frame-pointer -no-pie "test_${test}.cpp" -o "/tmp/skell_causal_${test}_san"
+            "/tmp/skell_causal_${test}_san"
+          done
+          g++ -std=c++17 -O3 -Wall -Wextra -Werror -ffp-contract=off -shared -fPIC bridge.cpp -o /tmp/skell_causal.so
+          g++ -std=c++17 -O3 -Wall -Wextra -Werror -ffp-contract=off -shared -fPIC formant_bridge.cpp -o /tmp/skell_formant.so
+          OPENBLAS_NUM_THREADS=1 python measure_chain.py /tmp/skell_causal.so /tmp/skell_causal_tones.json
+          OPENBLAS_NUM_THREADS=1 python measure_formant.py /tmp/skell_formant.so /tmp/skell_formant_cases.json
+
   windows-owned-vst3-host:
     runs-on: windows-latest
     timeout-minutes: 50
@@ -578,6 +592,28 @@ jobs:
             & $exe[0].FullName test "$golden/$case.json" --plugin $plugin --timeout-ms 60000
             if ($LASTEXITCODE -ne 0) { throw "Independent host acceptance failed: $case" }
           }
+      - name: Build owned fixed-latency research A/B VST3
+        shell: pwsh
+        run: |
+          cmake -S experiments/reconstruction_next/vst3 -B "$env:RUNNER_TEMP/skell-research-ab" -A x64 "-DJUCE_DIR=$env:RUNNER_TEMP/JUCE"
+          if ($LASTEXITCODE -ne 0) { throw "Research A/B configure failed" }
+          cmake --build "$env:RUNNER_TEMP/skell-research-ab" --config Release --target SkellResearchAB_VST3 SkellResearchNativeBridge --parallel 2
+          if ($LASTEXITCODE -ne 0) { throw "Research A/B build failed" }
+          $plugin = "$env:RUNNER_TEMP/skell-research-ab/SkellResearchAB_artefacts/Release/VST3/Skell DSP Research AB.vst3"
+          $module = "$plugin/Contents/x86_64-win/Skell DSP Research AB.vst3"
+          $bridge = "$env:RUNNER_TEMP/skell-research-ab/Release/SkellResearchNativeBridge.dll"
+          if (!(Test-Path $module) -or !(Test-Path $bridge)) { throw "Research A/B module or bridge missing" }
+          $sha = (Get-FileHash $module -Algorithm SHA256).Hash.ToLower()
+          python experiments/reconstruction_next/host_smoke.py $plugin $bridge "$env:RUNNER_TEMP/research-ab-host.json" --module-sha256 $sha
+          if ($LASTEXITCODE -ne 0) { throw "Research A/B host regression failed" }
+      - name: Upload tested research A/B fixture (not production)
+        uses: actions/upload-artifact@v4
+        with:
+          name: Skell-DSP-Research-AB-Windows-VST3
+          path: |
+            ${{ runner.temp }}/skell-research-ab/SkellResearchAB_artefacts/Release/VST3/
+            ${{ runner.temp }}/research-ab-host.json
+          if-no-files-found: error
       - name: Upload verified owned analyzer build
         uses: actions/upload-artifact@v4
         with:

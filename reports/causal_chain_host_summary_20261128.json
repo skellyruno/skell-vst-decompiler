@@ -1,0 +1,115 @@
+{
+  "parent": "40a7da946ffc70bdd732fd747f2257773f6a511a",
+  "scope": "independent research and owned VST3 only; no vendor parity or production promotion",
+  "source_blobs": {
+    "CausalClip.h": "b5bbd086d1435f3d47fed7e8234cd3a2d97c44f5",
+    "SideBudgetFast.h": "e99819fd0c7aade614482f21fbaa5a89376303ca",
+    "SideBudgetParallel.h": "5d2320a4e48ab866e4fcd9f7865f5c31238cc91a",
+    "bridge.cpp": "f6a61043a921461b335c9bb12627c72c2e48ed8b",
+    "test_native.cpp": "7ecf5906fb49668a4a4b9d478f4cae4288bbcfa5",
+    "stress.cpp": "7532a34610d3d17d7bc72a7c3f0753073683a053",
+    "measure_chain.py": "8d9698dece3167f467bd98ecc016096c63969a46",
+    "listening.py": "4151a20d6b96f56e6391725d354f1143bb9f2cc7",
+    "make_lab.py": "0b3ec627397166122486f505ee4ac6b3944ff641",
+    "FormantMatch.h": "910e28a49bd7c0cade62217299820e5ac09ec6e8",
+    "formant_bridge.cpp": "d6eac44576d670c925191ccfacac262d20b96fed",
+    "test_formant.cpp": "6dbc700d40d56f23d95adf40bca42f2a4de31db5",
+    "measure_formant.py": "2e9482793e55f627b88ce19af93978f7ee68ad9b",
+    "vst3/CMakeLists.txt": "d035e53db8c4caa952337a8cad2b0489e1605647",
+    "vst3/Processor.cpp": "f1a68511ab7bd4c49ceb744122183cfc13cf4c67",
+    "host_smoke.py": "8b9c25adc37ee3c71f578baa7af7b1746bcb67f1"
+  },
+  "clip": {
+    "prototype_taps": 1025,
+    "direct_latency_samples": 64,
+    "staged_latency_samples": 65,
+    "direct_oracle_max": 2.3314683517128287e-15,
+    "tone_conditions": 24,
+    "clipped_tone_conditions": 16,
+    "max_abs_fundamental_difference_vs_direct16_db": 0.0005707426812833205,
+    "worst_absolute_staged_fundamental_error_vs_ideal64_db": 2.7075514750110496,
+    "clipped_alias_delta_range_db": [
+      -0.0034337081629303157,
+      0.0009386465368095287
+    ],
+    "recorded_cases": 10,
+    "paired_runs_per_case": 3,
+    "median_paired_time_ratio": 0.5565852584436732,
+    "median_direct_seconds_per_four_second_stereo_excerpt": 0.45847595700001875,
+    "median_staged_seconds": 0.25140279999999393,
+    "median_relative_waveform_difference": 2.8062993997246226e-7,
+    "max_relative_waveform_difference": 8.376169229187931e-7,
+    "max_abs_rms_difference_db": 0.0000012940182393795722
+  },
+  "stereo": {
+    "exact_parity_frames": 1164300,
+    "hostile_baseline_phase_violations": 1762532,
+    "latency_samples": 20,
+    "rate": 192000,
+    "one_second_8_loud_64": {
+      "original_misses": 3000,
+      "fast_misses": 2156,
+      "parallel_misses": 18,
+      "total": 3000,
+      "parallel_total_seconds": 0.478135903,
+      "original_total_seconds": 1.14258549
+    },
+    "one_second_8_loud_128": {
+      "original_misses": 1500,
+      "fast_misses": 1133,
+      "parallel_misses": 0,
+      "total": 1500,
+      "parallel_total_seconds": 0.510333976,
+      "original_total_seconds": 1.15333627
+    },
+    "ten_second_8_loud_64": {
+      "misses": 260,
+      "total": 30000,
+      "total_seconds": 4.95515467,
+      "p99_us": 321.454,
+      "worst_us": 4379.709
+    },
+    "ten_second_8_loud_128": {
+      "misses": 47,
+      "total": 15000,
+      "total_seconds": 4.97817155,
+      "p99_us": 499.971,
+      "worst_us": 19000.867
+    }
+  },
+  "formant": {
+    "synthetic_cases": 36,
+    "recorded_excitation_cases": 10,
+    "median_before_relative_error": 0.9988337366386348,
+    "max_after_relative_error": 5.339910460252655e-13,
+    "identity_frames": 500000,
+    "identity_max_abs_error": 4.63865057476e-15,
+    "added_lookahead": 0,
+    "model": "known artificial poles, not estimated formants"
+  },
+  "host": {
+    "platform": "Linux x64 Debian 13, Pedalboard 0.9.23",
+    "module_sha256": "41714fbcadd8e24e8b0fcb128ad368d95593a440ea96dfa18993581add680eb4",
+    "renders": 90,
+    "synthetic_renders": 40,
+    "recording_renders": 50,
+    "exact_block_partition": true,
+    "reported_latency_samples": 65,
+    "max_oracle_error": 2.9802322387695312e-8,
+    "windows": "pending",
+    "FL_Studio": "unverified"
+  },
+  "kit": {
+    "name": "SKELLY_QUICK4_OFFLINE_KIT_2026-11-26.zip",
+    "manifest_verified": 13,
+    "juce": "29396c22c93392d6738e021b83196283d6e4d850"
+  },
+  "listening": {
+    "blind_pairs": 10,
+    "matched_wav_files": 20,
+    "zip_integrity": "passed",
+    "javascript_syntax": "passed",
+    "browser": "blocked by administrator policy",
+    "subjective": "pending"
+  }
+}
