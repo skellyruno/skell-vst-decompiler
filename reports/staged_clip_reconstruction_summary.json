@@ -1,0 +1,51 @@
+{
+  "scope": "independent research; no vendor parity, production, or host claim",
+  "parent": "8e5e46be525a45509e256f56bea9515a32a237e6",
+  "tones": {
+    "unique": 24,
+    "clipped": 16,
+    "alias_median_delta_db": -24.335548981266477,
+    "maximum_absolute_fundamental_error_db": 0.0005561385346375403,
+    "joint_gate_pass": 16,
+    "waveform_improved": 16
+  },
+  "recording_clipping": {
+    "cases": 10,
+    "minimum_error_ratio": 0.059101429361279406,
+    "maximum_error_ratio": 0.06535379537797882,
+    "median_error_ratio": 0.06217720173366106,
+    "versus_direct16_error_ratio_min": 1.0000402600680607,
+    "versus_direct16_error_ratio_max": 1.0136685099019862,
+    "median_offline_cost_ratio": 7.484867219516813,
+    "native_high_rate_stereo_frames": 28224000,
+    "native_max_error": 2.220446049250313e-16
+  },
+  "side": {
+    "cases": 30,
+    "old_16x_overload_cases": 4,
+    "new_16x_overload_cases": 0,
+    "new_32x_overload_cases": 0,
+    "max16": 0.9825319553008371,
+    "max32": 0.9834179449048777,
+    "max_oracle_error": 4.996003610813204e-16,
+    "max_mono_error": 1.1102230246251565e-16,
+    "min_side_rms_delta_db": -0.3001584592193898,
+    "baseline_violations": 0,
+    "latency_samples": 20,
+    "optimized_vs_dense_max_error": 0,
+    "median_paired_native_time_ratio": 0.1307101718907901
+  },
+  "native_tests": {
+    "clip_oracle_checks": 400000,
+    "side_kernel_checks": 12419200,
+    "optimized": "passed",
+    "asan_ubsan": "passed"
+  },
+  "sources": [
+    "59fa28533fff88701aec7df31badf1c1b2741b834756d56bb7da6dbe977894a9",
+    "614283015cb49a7e4f5e16edf05075582e558632f0fd43b5f69050461d21be37",
+    "d2d36f2208f6bfa31874b94c159a9a87193a56db2170a19174e3bc3ad5217c3c",
+    "4e1255e589b9c67cd8a63cd55352eddb46eaff78152be3a4ed81dd0e3acaf9b2",
+    "d2c89060fc9a795d2a6ae0f52e10b5c3a2f6f235ce07b779aae4a43e2b50"
+  ]
+}

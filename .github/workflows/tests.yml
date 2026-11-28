@@ -470,6 +470,18 @@ jobs:
           g++ -std=c++17 -O3 -Wall -Wextra -Werror -ffp-contract=off -shared -fPIC experiments/IntervalClip.cpp -o /tmp/skell_interval.so
           OPENBLAS_NUM_THREADS=1 python benchmarks/milestone_signal_gates.py /tmp/skell_interval.so --output /tmp/skell_interval_tones.json
 
+      - name: Independent staged clip and finite reconstruction budget
+        run: |
+          cd experiments/reconstruction_next
+          for test in staged_clip reconstruction_side; do
+            g++ -std=c++17 -O3 -Wall -Wextra -Werror -ffp-contract=off -UNDEBUG "test_${test}.cpp" -o "/tmp/skell_${test}"
+            "/tmp/skell_${test}"
+            g++ -std=c++17 -O1 -g -Wall -Wextra -Werror -ffp-contract=off -UNDEBUG -fsanitize=address,undefined -fno-omit-frame-pointer -no-pie "test_${test}.cpp" -o "/tmp/skell_${test}_san"
+            "/tmp/skell_${test}_san"
+          done
+          g++ -std=c++17 -O3 -Wall -Wextra -Werror -ffp-contract=off -shared -fPIC ReconstructionSide.cpp -o /tmp/skell_reconstruction.so
+          OPENBLAS_NUM_THREADS=1 python measure.py /tmp/skell_reconstruction.so /tmp/skell_stage_tones.json
+
   windows-owned-vst3-host:
     runs-on: windows-latest
     timeout-minutes: 50
